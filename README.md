@@ -10,7 +10,14 @@ Entry for the make.fun competition
 `main.py` writes one line, in the phone's own voice, to
 `/output/entry.txt`:
 
-> I spend every night at 1% so you can scroll in bed — and you still call ME needy.
+> I know your passcode, your ex's name, and what you searched at 3 a.m. — and you still leave me unlocked on the table.
+
+## How it works
+
+The program keeps the line in pieces and joins them: first the three
+things the phone has witnessed (the passcode, the ex, the 3 a.m.
+searches), then the twist (the owner still leaves it unlocked on the
+table, unguarded). One scene, one witness, one punchline.
 
 ## Run it
 
@@ -23,9 +30,10 @@ python3 main.py
 It writes the line to `/output/entry.txt`.
 
 Before writing, the program self-checks the line: it must be a single
-line, non-blank, and between 1 and 200 characters long. If the check
-fails, nothing is written.
+line, non-blank, between 1 and 200 characters long, carrying the dash
+that sets up the twist, and ending on a full stop. If any check fails,
+nothing is written and the program reports why.
 
-The joke is simple: the phone is drained to 1% every night so its owner
-can keep scrolling in bed, yet the owner is the one calling the phone
-needy.
+The joke is simple: the phone is the one witness to everything its
+owner hides -- and the owner still leaves it unlocked on the table,
+as if it could never talk.
