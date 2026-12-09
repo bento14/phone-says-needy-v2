@@ -5,27 +5,25 @@ Writes a single line, in the phone's own voice, to /output/entry.txt,
 as required by the make.fun competition
 u-rainaaprilia-the-funniest-thing-your-phone-would-say-19233aef.
 
-First pass (draft): the phone complains it only gets plugged in at 1%,
-while even the owner's plants get watered on a schedule.
+The joke, in one sentence: the phone is the one witness to everything
+its owner hides -- passcode, ex, 3 a.m. searches -- and the owner still
+leaves it unlocked on the table, unguarded, as if it could never talk.
 
-Second pass (revision): the draft fails criterion 2 -- it carries two
-ideas (battery neglect AND plants on a schedule), so after reading it
-you cannot say in one sentence what the joke was, and the plants
-comparison lands as a mild smile, not a laugh. The revision cuts the
-plants entirely and keeps one idea: the phone spends every night
-drained to 1% so its owner can scroll in bed, yet the owner is the one
-who calls the phone needy. The "needy" label flips from the phone to
-the owner -- that reversal is the surprise (criterion 4) and the
-repeatable punchline (criterion 5), while battery plus bedtime
-scrolling keeps the voice squarely the phone's (criterion 3).
+Draft (first pass): "I know your passcode, your ex's name, and what you
+searched at 3 a.m. -- and you still hand me to strangers to show photos."
+Revision (second pass): handing the phone to strangers split the joke
+into a second scene and softened the kicker, so it was cut. The revision
+keeps one scene -- the phone left unlocked on the table -- and ends on
+the owner's own carelessness, which is the surprise and the repeatable
+punchline: the witness is unguarded.
 """
 
 import os
 import sys
 
 LINE = (
-    "I spend every night at 1% so you can scroll in bed \u2014 "
-    "and you still call ME needy."
+    "I know your passcode, your ex's name, and what you searched "
+    "at 3 a.m. \u2014 and you still leave me unlocked on the table."
 )
 
 
